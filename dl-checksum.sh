@@ -46,6 +46,6 @@ dl_ver () {
     dl "$lchecksum" "$ver" windows amd64
 }
 
-for v in "${@:-2.4.2}"; do
+for v in "${@:-2.4.3}"; do
     dl_ver "$v"
 done
