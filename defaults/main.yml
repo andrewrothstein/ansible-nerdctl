@@ -1,6 +1,6 @@
 ---
 # defaults file for nerdctl
-nerdctl_ver: 2.4.2
+nerdctl_ver: 2.4.3
 nerdctl_arch_map:
   aarch64: arm64
   ppc64le: ppc64le
@@ -865,3 +865,21 @@ nerdctl_checksums:
     linux-s390x: sha256:b170c05f17c2c8d1cd2093b1b75cbb4c039c2ecbe40918f48cb9c7e8a7c0f796
     # https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-windows-amd64.tar.gz
     windows-amd64: sha256:03891a599848e819dee0f79f1adb6bd3022df737980df7ea5ffe0649fec9cd80
+  # https://github.com/containerd/nerdctl/releases/download/v2.4.3/SHA256SUMS
+  '2.4.3':
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-freebsd-amd64.tar.gz
+    freebsd-amd64: sha256:58691fd5a5f4b0da0a9fba2cfb39f5291dd5cbb99e5ecc728158fbcbf90e4392
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-amd64.tar.gz
+    linux-amd64: sha256:d1a82bae6efc4f69bc00e891d958ff7b477b51d4b3c07ea257c00f35acfa1ddd
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm-v7.tar.gz
+    linux-arm-v7: sha256:6449442292fb5221518d0bd0d66a103f2335a7c19929167baa5eeadd462138bd
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm64.tar.gz
+    linux-arm64: sha256:61380fec4fc6aeba88ce32137e15b6856cfaacdce1ffa3f55dc8efde3fe21336
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:5eb761333797710cda0f420b2bf87929b2a317d4ab869e46d4e0699a66cc0b85
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-riscv64.tar.gz
+    linux-riscv64: sha256:ce3baed73f320db4f9b62f43ae606c19884a2c3c4c652df33002aac5e40d4000
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-s390x.tar.gz
+    linux-s390x: sha256:d07f3cbd4214cbc4d45e7f134b6cf4a63fa456e9a176e2e2fb6523fa44cfb231
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-windows-amd64.tar.gz
+    windows-amd64: sha256:71f53fee9f96f6d454b72d7be74f8feaae359b28b001538b6d6751969b993b07
