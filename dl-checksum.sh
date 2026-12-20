@@ -28,6 +28,21 @@ dl()
     printf "    %s: sha256:%s\n" "$platform" "$sum"
 }
 
+# like dl, but skip platforms that this release does not publish
+# (e.g. linux-loong64 starts at 2.1.1)
+dl_opt()
+{
+    local lchecksum=$1
+    local ver=$2
+    local os=$3
+    local arch=$4
+    local archive_type=${5:-"tar.gz"}
+    local file="nerdctl-${ver}-${os}-${arch}.${archive_type}"
+    if awk -v f="$file" '$2 == f || $2 == "*" f {found=1} END {exit !found}' "$lchecksum"; then
+        dl "$@"
+    fi
+}
+
 dl_ver () {
     local ver=$1
     local checksum_url="${MIRROR}/v${ver}/SHA256SUMS"
@@ -40,6 +55,7 @@ dl_ver () {
     dl "$lchecksum" "$ver" linux amd64
     dl "$lchecksum" "$ver" linux arm-v7
     dl "$lchecksum" "$ver" linux arm64
+    dl_opt "$lchecksum" "$ver" linux loong64
     dl "$lchecksum" "$ver" linux ppc64le
     dl "$lchecksum" "$ver" linux riscv64
     dl "$lchecksum" "$ver" linux s390x
