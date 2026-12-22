@@ -3,7 +3,11 @@
 nerdctl_ver: 2.4.4
 nerdctl_arch_map:
   aarch64: arm64
+  arm64: arm64
+  armv7l: arm-v7
+  loongarch64: loong64
   ppc64le: ppc64le
+  riscv64: riscv64
   s390x: s390x
   x86_64: amd64
 nerdctl_parent_install_dir: /usr/local
@@ -551,6 +555,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:06ec5d079166a69ea0326af7f30dd7306c03a25dcf27b186bc125230f5d827c3
     # https://github.com/containerd/nerdctl/releases/download/v2.1.1/nerdctl-2.1.1-linux-arm64.tar.gz
     linux-arm64: sha256:648a053c9b5f4e0da1b474fdec40ea7f5b2eb2c1ce88c7881a7c6c2cd11c6478
+    # https://github.com/containerd/nerdctl/releases/download/v2.1.1/nerdctl-2.1.1-linux-loong64.tar.gz
+    linux-loong64: sha256:c8ab8e628b66ce251af03e4484cadf4509612ceb5850fa3eddd0e6338420791f
     # https://github.com/containerd/nerdctl/releases/download/v2.1.1/nerdctl-2.1.1-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:f277823a3814c6309bf4d31e94e2b8fec24c99326e517ec81c325e081dd7c20a
     # https://github.com/containerd/nerdctl/releases/download/v2.1.1/nerdctl-2.1.1-linux-riscv64.tar.gz
@@ -569,6 +575,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:8dab9e2cfe58b94e3e0de837c2ba4dec6864c014848f59bc764a2b8db44322b5
     # https://github.com/containerd/nerdctl/releases/download/v2.1.2/nerdctl-2.1.2-linux-arm64.tar.gz
     linux-arm64: sha256:af6b8c9028fb1adc84b64c9a63da0f369bfa5cfc9176c8b7c58a573d30bd8a74
+    # https://github.com/containerd/nerdctl/releases/download/v2.1.2/nerdctl-2.1.2-linux-loong64.tar.gz
+    linux-loong64: sha256:3435d354bc2eea623b53f77783569a9ba3453ab32b2a3b7fcd3322d0c73accce
     # https://github.com/containerd/nerdctl/releases/download/v2.1.2/nerdctl-2.1.2-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:2008c94b18900f3a58439ae9dcb7aa6659da82e2d0c9d67ffbecdaa152b9b0bd
     # https://github.com/containerd/nerdctl/releases/download/v2.1.2/nerdctl-2.1.2-linux-riscv64.tar.gz
@@ -587,6 +595,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:5176c4fc55d2d769f619da6cc577c5e4b1fa64d5ff9911df269980084fd9708b
     # https://github.com/containerd/nerdctl/releases/download/v2.1.3/nerdctl-2.1.3-linux-arm64.tar.gz
     linux-arm64: sha256:62e34ce6156c942368968c0d88c731cb2f3b341785d584e56a2c175916d5f88d
+    # https://github.com/containerd/nerdctl/releases/download/v2.1.3/nerdctl-2.1.3-linux-loong64.tar.gz
+    linux-loong64: sha256:22f64ef24c9e7dc17fdc45f96d07aba9b7da2a7d6db8a2842698a586af001004
     # https://github.com/containerd/nerdctl/releases/download/v2.1.3/nerdctl-2.1.3-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:a3ca5c287bc3dad0d23ee8c10a9acfd86910bc120737763bd4cefb872b33b958
     # https://github.com/containerd/nerdctl/releases/download/v2.1.3/nerdctl-2.1.3-linux-riscv64.tar.gz
@@ -605,6 +615,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:dcb2786c45913903e84ee2cbc064f9812b3f7e82bb208b14d622cd4707882063
     # https://github.com/containerd/nerdctl/releases/download/v2.1.4/nerdctl-2.1.4-linux-arm64.tar.gz
     linux-arm64: sha256:aaf5acbbb044d82038518780cebebcc2a901afde2db465d3581b8987c2d6f6fc
+    # https://github.com/containerd/nerdctl/releases/download/v2.1.4/nerdctl-2.1.4-linux-loong64.tar.gz
+    linux-loong64: sha256:09b6572a9102de0d24c6fdf5b241113653ed331346f9c9306ecae5f82ce215c9
     # https://github.com/containerd/nerdctl/releases/download/v2.1.4/nerdctl-2.1.4-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:82b3c3ccbf314e27591977268c81f92660bf6b78fc568e4e7dc1b583f61b622d
     # https://github.com/containerd/nerdctl/releases/download/v2.1.4/nerdctl-2.1.4-linux-riscv64.tar.gz
@@ -623,6 +635,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:a946db17dca42c0835d4ef891057afda03998501f600db3825f8f421f9c0180e
     # https://github.com/containerd/nerdctl/releases/download/v2.1.5/nerdctl-2.1.5-linux-arm64.tar.gz
     linux-arm64: sha256:d8d7caea291e0ad828dfb885fed2b9ee6703432be54ff3b62ed81aedd8431f63
+    # https://github.com/containerd/nerdctl/releases/download/v2.1.5/nerdctl-2.1.5-linux-loong64.tar.gz
+    linux-loong64: sha256:eaad5600e78ca3827756d333a398fba0ef485365754458aa83706533b092b725
     # https://github.com/containerd/nerdctl/releases/download/v2.1.5/nerdctl-2.1.5-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:18c72aa80d974394452058472e0dfcfe6200307969a17a33ffe1a85606a2663c
     # https://github.com/containerd/nerdctl/releases/download/v2.1.5/nerdctl-2.1.5-linux-riscv64.tar.gz
@@ -641,6 +655,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:9523cce6ed87d379fe06d9b043936398f1b047917037d0faae151de83acb3b4d
     # https://github.com/containerd/nerdctl/releases/download/v2.1.6/nerdctl-2.1.6-linux-arm64.tar.gz
     linux-arm64: sha256:5c30be3ec118eb222bf635f8049c2f96b4c46d9343ec445058e9bc2ee9531c28
+    # https://github.com/containerd/nerdctl/releases/download/v2.1.6/nerdctl-2.1.6-linux-loong64.tar.gz
+    linux-loong64: sha256:ff37ee42ff72d84adc32bb48ccff4d225fa3ce05044e31a1ccfc3f840c06153e
     # https://github.com/containerd/nerdctl/releases/download/v2.1.6/nerdctl-2.1.6-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:807678bc5042cccf81dbe13b00bbe8e18dc24412481c3cc68eafa316ae43842d
     # https://github.com/containerd/nerdctl/releases/download/v2.1.6/nerdctl-2.1.6-linux-riscv64.tar.gz
@@ -659,6 +675,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:91f286e4babbd6e000e743f55e2ec6fd6b93f5b227386175f7932d247ab5a431
     # https://github.com/containerd/nerdctl/releases/download/v2.2.0/nerdctl-2.2.0-linux-arm64.tar.gz
     linux-arm64: sha256:37b353122e0785578d1680fb1d7be546f4c64d0a4aed7875d3a216b2c44be76d
+    # https://github.com/containerd/nerdctl/releases/download/v2.2.0/nerdctl-2.2.0-linux-loong64.tar.gz
+    linux-loong64: sha256:7485673189a009e4c6649d306d06aced67febb44b492dc3bc015296a18ec8321
     # https://github.com/containerd/nerdctl/releases/download/v2.2.0/nerdctl-2.2.0-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:cc9f55ffec892498bb27db1f6b0eef16b591ee4ce873b61f2fd9a9a30930c620
     # https://github.com/containerd/nerdctl/releases/download/v2.2.0/nerdctl-2.2.0-linux-riscv64.tar.gz
@@ -677,6 +695,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:8d49681ac806dd3acb2477675daba3574b7d019aea26513ac1960549473738df
     # https://github.com/containerd/nerdctl/releases/download/v2.2.1/nerdctl-2.2.1-linux-arm64.tar.gz
     linux-arm64: sha256:abc83c9ac3d843c3442eedfb61c6456b8b59b1e4cd69f69598ca1582acc7c094
+    # https://github.com/containerd/nerdctl/releases/download/v2.2.1/nerdctl-2.2.1-linux-loong64.tar.gz
+    linux-loong64: sha256:550ea69f18f292ef7084cd80f883de191db96c451c77a2a65e92b23d141bffe5
     # https://github.com/containerd/nerdctl/releases/download/v2.2.1/nerdctl-2.2.1-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:05c3573e0468fbe6ccecce497b8129beec0fa1d8afadeba244e3d5ac63047fce
     # https://github.com/containerd/nerdctl/releases/download/v2.2.1/nerdctl-2.2.1-linux-riscv64.tar.gz
@@ -695,6 +715,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:a5515536b3a85486c819f9ca278b63eb1a182ee2a4ce0a7a68f9f36249e18685
     # https://github.com/containerd/nerdctl/releases/download/v2.2.2/nerdctl-2.2.2-linux-arm64.tar.gz
     linux-arm64: sha256:4e222d6be16d94052079a4773e04f21c82e07f9b5847163fed78396e6ad8eeb5
+    # https://github.com/containerd/nerdctl/releases/download/v2.2.2/nerdctl-2.2.2-linux-loong64.tar.gz
+    linux-loong64: sha256:ff9646e5d272d407ad33955026d4b25be55315bb7f2b68456ae336aa408a45ca
     # https://github.com/containerd/nerdctl/releases/download/v2.2.2/nerdctl-2.2.2-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:afc4635fa900815857be72dc17fcbfe81a35251c7de9aac62187974c3e49328c
     # https://github.com/containerd/nerdctl/releases/download/v2.2.2/nerdctl-2.2.2-linux-riscv64.tar.gz
@@ -713,6 +735,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:e78ec97dba0a7cae341a8669d448a38869764ef1edac7ab6f645f2109665a4dd
     # https://github.com/containerd/nerdctl/releases/download/v2.3.0/nerdctl-2.3.0-linux-arm64.tar.gz
     linux-arm64: sha256:7c53628e76cdb6bd7642f8aef7f838d413dd53957c6bbf5a78dc2208d58b81f1
+    # https://github.com/containerd/nerdctl/releases/download/v2.3.0/nerdctl-2.3.0-linux-loong64.tar.gz
+    linux-loong64: sha256:03d19a932077dcc8a77040534087a2b37368360cc19da871ea43feb734351ebf
     # https://github.com/containerd/nerdctl/releases/download/v2.3.0/nerdctl-2.3.0-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:3f6f9d64095e13deb7d1c7a873b2e7bc60c09f77f274897e7191a0e01b8d319f
     # https://github.com/containerd/nerdctl/releases/download/v2.3.0/nerdctl-2.3.0-linux-riscv64.tar.gz
@@ -731,6 +755,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:7a144e5a2cc3a88b6402734c26d58acc2741a63dab701e159a380db4e47de717
     # https://github.com/containerd/nerdctl/releases/download/v2.3.1/nerdctl-2.3.1-linux-arm64.tar.gz
     linux-arm64: sha256:12c5e574ade6114bd271cf4bac523760064f557e697ef6b9a02eb630d74a4c03
+    # https://github.com/containerd/nerdctl/releases/download/v2.3.1/nerdctl-2.3.1-linux-loong64.tar.gz
+    linux-loong64: sha256:5b9abbff5e2ca04642ad775cc9691e4efd90e74fc6b90728f1b186b5026aced4
     # https://github.com/containerd/nerdctl/releases/download/v2.3.1/nerdctl-2.3.1-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:41d12a39a2284cd85113266c8cd061781864a446681c56635294be48eb9cf4d0
     # https://github.com/containerd/nerdctl/releases/download/v2.3.1/nerdctl-2.3.1-linux-riscv64.tar.gz
@@ -749,6 +775,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:6a607f8222716e13a86464ab1c2d88e7e88ed4717585adfe8d75811fc5b34924
     # https://github.com/containerd/nerdctl/releases/download/v2.3.2/nerdctl-2.3.2-linux-arm64.tar.gz
     linux-arm64: sha256:bb91d4370834ea6b61f4e7bc5f0c3036bced2999dcbf0d0c23924fff7d5b2534
+    # https://github.com/containerd/nerdctl/releases/download/v2.3.2/nerdctl-2.3.2-linux-loong64.tar.gz
+    linux-loong64: sha256:48b373d58fb8b4b34b6398c8b4e4544dfe9d108bd40ba512f0ae3dab19b975f9
     # https://github.com/containerd/nerdctl/releases/download/v2.3.2/nerdctl-2.3.2-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:fc8081986baea9c166ab64da387b1efcae1f1d3f54b7cb75e990ec9064007e59
     # https://github.com/containerd/nerdctl/releases/download/v2.3.2/nerdctl-2.3.2-linux-riscv64.tar.gz
@@ -767,6 +795,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:23a421861b9a739ae910cb7abec6ad1bdcf61209e27c5b3fe3cd6021bf31feff
     # https://github.com/containerd/nerdctl/releases/download/v2.3.3/nerdctl-2.3.3-linux-arm64.tar.gz
     linux-arm64: sha256:c3777dd6f047bb3652647fef1774b22f28a3276ee59eb2d6b6f1a992ab2807af
+    # https://github.com/containerd/nerdctl/releases/download/v2.3.3/nerdctl-2.3.3-linux-loong64.tar.gz
+    linux-loong64: sha256:345bfa1ad0ee3cc55b1eb9a718b068908016f5408097bf5e82a3185588482b37
     # https://github.com/containerd/nerdctl/releases/download/v2.3.3/nerdctl-2.3.3-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:39a65a9b736026a8e4198547a35933c41a09a24d2cce5ab7c9d05c977906201a
     # https://github.com/containerd/nerdctl/releases/download/v2.3.3/nerdctl-2.3.3-linux-riscv64.tar.gz
@@ -785,6 +815,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:a518970db8531e0fe3e949dcf5162dbebf2e9d11853c0dcf125250bc73044fbb
     # https://github.com/containerd/nerdctl/releases/download/v2.3.4/nerdctl-2.3.4-linux-arm64.tar.gz
     linux-arm64: sha256:a472dc660a6d862c88828b18002d74c4d6e31a636e1b5779368b225cc1a2fde6
+    # https://github.com/containerd/nerdctl/releases/download/v2.3.4/nerdctl-2.3.4-linux-loong64.tar.gz
+    linux-loong64: sha256:5f3e3bb718ce651b8900b92fae3b986d3d550cab67b82b7beaa95c4e4485c1f3
     # https://github.com/containerd/nerdctl/releases/download/v2.3.4/nerdctl-2.3.4-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:e74c0032299eb64b0d5374da536598afac1bb15f4d6ae5f6d1b18879a08bc9ea
     # https://github.com/containerd/nerdctl/releases/download/v2.3.4/nerdctl-2.3.4-linux-riscv64.tar.gz
@@ -803,6 +835,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:74f82d1c860eb20827f56fd8598b0cb4a05dbb3bbcd3dad9f306566f7a5d0eda
     # https://github.com/containerd/nerdctl/releases/download/v2.3.5/nerdctl-2.3.5-linux-arm64.tar.gz
     linux-arm64: sha256:76ced9bd0d03f6140f9cf7b927958b654cb8d5ecd3c58af585d096c8bdf9d6c2
+    # https://github.com/containerd/nerdctl/releases/download/v2.3.5/nerdctl-2.3.5-linux-loong64.tar.gz
+    linux-loong64: sha256:60be32a6e0d345a884b74e7fa77342f13ddd5b6c6740375b20c6e770c59d53cd
     # https://github.com/containerd/nerdctl/releases/download/v2.3.5/nerdctl-2.3.5-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:1263ac5fb8922d4a7b929ee3db3ae22481fa8807081c5fb8529d33128b166252
     # https://github.com/containerd/nerdctl/releases/download/v2.3.5/nerdctl-2.3.5-linux-riscv64.tar.gz
@@ -821,6 +855,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:5d7b33b4c57c80c11fe92939f216a4ece127fc5b7c5281b132909a55dd445721
     # https://github.com/containerd/nerdctl/releases/download/v2.4.0/nerdctl-2.4.0-linux-arm64.tar.gz
     linux-arm64: sha256:934ea9b00f61ab57f28e863b12ae027c83856ea9683848cb5083c298cadb4c1b
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.0/nerdctl-2.4.0-linux-loong64.tar.gz
+    linux-loong64: sha256:f4fa207a353661e8563de8066fee505626d75e8e9c8c97120f4bc8215a343f31
     # https://github.com/containerd/nerdctl/releases/download/v2.4.0/nerdctl-2.4.0-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:61244ca5814d0b807e16cda6c9d1714cacda65adc23f67397026038399bdbca7
     # https://github.com/containerd/nerdctl/releases/download/v2.4.0/nerdctl-2.4.0-linux-riscv64.tar.gz
@@ -839,6 +875,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:2bf3cc7116b0ffdc6849ed3dfa3e6acd062a3571476bed96817ffac6ceeef38c
     # https://github.com/containerd/nerdctl/releases/download/v2.4.1/nerdctl-2.4.1-linux-arm64.tar.gz
     linux-arm64: sha256:2b60e7311589342abec39ffd2c172bef51da31ccc1278a89ec3aa04d1d3040bb
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.1/nerdctl-2.4.1-linux-loong64.tar.gz
+    linux-loong64: sha256:0340d364c00f174b874822b39de4fef7e7865ec4a259cdf13e3af5539feb9057
     # https://github.com/containerd/nerdctl/releases/download/v2.4.1/nerdctl-2.4.1-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:04a2db0f9a16079d621dc78821b929f60311987f9e2bc10919827cb0d4051daa
     # https://github.com/containerd/nerdctl/releases/download/v2.4.1/nerdctl-2.4.1-linux-riscv64.tar.gz
@@ -857,6 +895,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:6697b595d23d29206e8935d8bd829ae2e4e4cd71a6ce9cad59f4933f62213ecf
     # https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-arm64.tar.gz
     linux-arm64: sha256:6bb9cfe435be3745c079cde6c1fd14d6515a84de2b285993d1d3e2be2c4fa36a
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-loong64.tar.gz
+    linux-loong64: sha256:2cc0e25101d5af5439a780f1dce9bc87dbd8d220dc976c003c0b120346467a5e
     # https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:5d1c593cc38f0733b3b1b042b83e408e1a2cf8838a667e8eb0531a9bd318ccd4
     # https://github.com/containerd/nerdctl/releases/download/v2.4.2/nerdctl-2.4.2-linux-riscv64.tar.gz
@@ -875,6 +915,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:6449442292fb5221518d0bd0d66a103f2335a7c19929167baa5eeadd462138bd
     # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-arm64.tar.gz
     linux-arm64: sha256:61380fec4fc6aeba88ce32137e15b6856cfaacdce1ffa3f55dc8efde3fe21336
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-loong64.tar.gz
+    linux-loong64: sha256:c438e60d4f633206bfbd513f1a6d5b7ca26fe7c36ff5f450e06bea0ea3404326
     # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:5eb761333797710cda0f420b2bf87929b2a317d4ab869e46d4e0699a66cc0b85
     # https://github.com/containerd/nerdctl/releases/download/v2.4.3/nerdctl-2.4.3-linux-riscv64.tar.gz
@@ -893,6 +935,8 @@ nerdctl_checksums:
     linux-arm-v7: sha256:91ea133b603557bc26995f31aa473c04bff0ee175c0af47e29d1a3716f62613c
     # https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-arm64.tar.gz
     linux-arm64: sha256:b3c01d664a07052c3feec6a770c36f5e3fc86ba5dcf74963d5de11f04430c349
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-loong64.tar.gz
+    linux-loong64: sha256:5e118b918b0e7e4f4d9993be9be6f281e80407a1587de4ad99112c9d2003bd8d
     # https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-ppc64le.tar.gz
     linux-ppc64le: sha256:b4934443d2c9eb0e3389c65c7c1c57aa486b90f38987d9e93ae1506278faff87
     # https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-linux-riscv64.tar.gz
