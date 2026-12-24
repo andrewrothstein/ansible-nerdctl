@@ -1,6 +1,6 @@
 ---
 # defaults file for nerdctl
-nerdctl_ver: 2.4.4
+nerdctl_ver: 2.4.5
 nerdctl_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -945,3 +945,23 @@ nerdctl_checksums:
     linux-s390x: sha256:47a31be0bdc0efda062189cbe3514e38fc01cfa92694912b72f812a8d8b9ae4c
     # https://github.com/containerd/nerdctl/releases/download/v2.4.4/nerdctl-2.4.4-windows-amd64.tar.gz
     windows-amd64: sha256:0cabcac3cf303eaf8c93e74dfca6f6630a5c912cd55341d93fe612360844e8cc
+  # https://github.com/containerd/nerdctl/releases/download/v2.4.5/SHA256SUMS
+  '2.4.5':
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-freebsd-amd64.tar.gz
+    freebsd-amd64: sha256:b56e3f1d750c796f1f43830fe802eb24f5e7e2bafdd9504b1db5b477bfcc21ed
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-amd64.tar.gz
+    linux-amd64: sha256:95ca9df6e7f87f0ead6408a4394078bc15df10ac3c7dee694ff09fd36a8ea343
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-arm-v7.tar.gz
+    linux-arm-v7: sha256:615a2b80611041af45c48957fa77591f977f99bd6ed220e761d5848f7a41826f
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-arm64.tar.gz
+    linux-arm64: sha256:7810d7067bf5d237872b6023a6da9541d21fc054a4910a478b216bab849c0a43
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-loong64.tar.gz
+    linux-loong64: sha256:07a0e3ee6271c7252b7ae2cb5cdac0cea015ce8b35e1a9eb4216a9540cdedc54
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:4af4ef82cad7e068e23b49d83896edb683ad0060f343406cce7ce5f577f2ec0a
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-riscv64.tar.gz
+    linux-riscv64: sha256:4c7bf9c36a202a33ad5ef1cedcda8f9148f2fc33cb5cb40ccd20e3a7ef35f8c7
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-linux-s390x.tar.gz
+    linux-s390x: sha256:eb13f3feba7b8ca219d591345ce2cc8211f700020b5faa9c841d99694d63714d
+    # https://github.com/containerd/nerdctl/releases/download/v2.4.5/nerdctl-2.4.5-windows-amd64.tar.gz
+    windows-amd64: sha256:3707555855f5c7608f300ed4e34f24e3e3da923e4d6650424dbfa81c3a940cc4
